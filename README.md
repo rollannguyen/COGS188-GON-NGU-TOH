@@ -1,6 +1,3 @@
-# COGS188 Project template
-Fork this repo.
+# COGS-188 Final Project - Reinforcement Learning Methods for Automated Penetration Testing
 
-Once you do it is is your repo. You are free to manage the repo as you see fit, edit this README, add data files, add scripts, etc. 
-
-Also, you are free and encouraged to share this project after the course and to add it to your portfolio. Just be sure to fork it to your GitHub at the end of the quarter!
+Penetration testing is typically a labor-intensive, long-winded, and often unrewarding process where cybersecurity professionals sequentially probe networks, find and exploit vulnerabilities, and gain access to secured assets. When posing a machine learning lens onto this process, we can describe automated penetration testing as a Markov decision process, with a partially observable environment, where reinforcement learning agents attack simulated enterprise networks. We propose comparing tabluar Q-learning, DGN, and PPO to analyze how perceived reward and reward design affects convergence, attack efficiency, and generalization to real-world networks, using action masking against uninformed, heuristic, and oracle search baselines to evaluate success rate, path efficiency, sample efficiency, and optimality gap.
