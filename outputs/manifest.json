@@ -1,0 +1,2282 @@
+[
+ {
+  "tier": "tiny",
+  "seed": 337907,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 481032,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 578884,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 543580,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "tiny",
+  "seed": 254601,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "tiny",
+  "seed": 375405,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 175251,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 503583,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 227156,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "tiny",
+  "seed": 594291,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "tiny",
+  "seed": 863121,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 832644,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 719499,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 813197,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "tiny",
+  "seed": 541426,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "tiny",
+  "seed": 672726,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 804952,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 559872,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 649357,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "tiny",
+  "seed": 857340,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "tiny",
+  "seed": 33583,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 764835,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 571519,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 379507,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "tiny",
+  "seed": 422947,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "tiny",
+  "seed": 845454,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 135091,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 394119,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 670824,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "tiny",
+  "seed": 22100,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "tiny",
+  "seed": 525338,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 980792,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 80394,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 950061,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "tiny",
+  "seed": 850540,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "tiny",
+  "seed": 554274,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 632218,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 357788,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 299693,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "tiny",
+  "seed": 328172,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "tiny",
+  "seed": 89280,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 912675,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 636899,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 28318,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "tiny",
+  "seed": 124276,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "tiny",
+  "seed": 511086,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 263925,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 391615,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 970660,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "tiny",
+  "seed": 647155,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "tiny",
+  "seed": 714168,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 531332,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 257286,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 615354,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "tiny",
+  "seed": 685513,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "tiny",
+  "seed": 729604,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 277325,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 997164,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "tiny",
+  "seed": 460899,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "tiny",
+  "seed": 8283,
+  "num_hosts": 6,
+  "num_services": 2,
+  "step_limit": 150,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   48,
+   7,
+   20
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "small",
+  "seed": 643775,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 34849,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 770058,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 368071,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "small",
+  "seed": 592932,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "small",
+  "seed": 459325,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 755094,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 541201,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 724755,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "small",
+  "seed": 262297,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "small",
+  "seed": 581568,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 753027,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 865519,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 511771,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "small",
+  "seed": 62348,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "small",
+  "seed": 362839,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 123909,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 409164,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 214840,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "small",
+  "seed": 516048,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "small",
+  "seed": 950372,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 641316,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 276879,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 545072,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "small",
+  "seed": 788371,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 1,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "small",
+  "seed": 344633,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 819626,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 292957,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 403087,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "small",
+  "seed": 249205,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "small",
+  "seed": 509491,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 457163,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 868947,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 424584,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "small",
+  "seed": 134032,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "small",
+  "seed": 144146,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 383286,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 311803,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 528576,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "small",
+  "seed": 498217,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 2,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "small",
+  "seed": 273145,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 62017,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 455583,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 817483,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 0.7
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "small",
+  "seed": 623468,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "small",
+  "seed": 203442,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 980686,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 827631,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 54130,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "small",
+  "seed": 452646,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "small",
+  "seed": 837820,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 0.85
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 116931,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 423289,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 804432,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "small",
+  "seed": 19821,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "test"
+ },
+ {
+  "tier": "small",
+  "seed": 725843,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 903814,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 538102,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "train"
+ },
+ {
+  "tier": "small",
+  "seed": 124412,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "val"
+ },
+ {
+  "tier": "small",
+  "seed": 839873,
+  "num_hosts": 10,
+  "num_services": 3,
+  "step_limit": 300,
+  "params": {
+   "num_os": 2,
+   "num_processes": 2,
+   "restrictiveness": 3,
+   "exploit_probs": 1.0
+  },
+  "dims": [
+   90,
+   11,
+   23
+  ],
+  "split": "test"
+ }
+]
